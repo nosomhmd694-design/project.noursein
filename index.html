@@ -1,0 +1,435 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A research page explaining CSS, its features, selectors, properties and importance in web design.">
+
+    <title>CSS | The Art of Web Design</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Background Effects -->
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+    <!-- Navigation -->
+    <header class="header">
+        <nav class="navbar container">
+
+            <a href="#home" class="logo">
+                <span class="logo-icon">C</span>
+                <span>CSS<span class="logo-dot">.</span></span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About CSS</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#selectors">Selectors</a></li>
+                <li><a href="#conclusion">Conclusion</a></li>
+            </ul>
+
+            <button class="theme-btn" id="themeBtn" aria-label="Toggle theme">
+                ☀
+            </button>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero container" id="home">
+
+            <div class="hero-content">
+
+                <span class="small-label">
+                    <span class="pulse"></span>
+                    WEB DESIGN RESEARCH
+                </span>
+
+                <h1>
+                    Style Your<br>
+                    <span>Digital World.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Discover how CSS transforms simple HTML pages
+                    into beautiful, organized, and interactive
+                    web experiences.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#about" class="btn primary-btn">
+                        Explore More <span>→</span>
+                    </a>
+
+                    <button class="btn secondary-btn" id="welcomeBtn">
+                        Say Hello ✨
+                    </button>
+                </div>
+
+                <p id="welcomeMessage" class="welcome-message"
+                    aria-live="polite"></p>
+
+            </div>
+
+            <div class="hero-visual">
+
+                <div class="visual-circle circle-one"></div>
+                <div class="visual-circle circle-two"></div>
+
+                <div class="code-card">
+
+                    <div class="code-header">
+                        <div class="window-dots">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                        <span>style.css</span>
+                    </div>
+
+                    <div class="code-content">
+                        <p><span class="pink">body</span> {</p>
+                        <p class="indent">
+                            <span class="purple">background</span>:
+                            <span class="yellow">#0b0812</span>;
+                        </p>
+                        <p class="indent">
+                            <span class="purple">color</span>:
+                            <span class="yellow">#ffffff</span>;
+                        </p>
+                        <p class="indent">
+                            <span class="purple">font-family</span>:
+                            <span class="green">Outfit</span>;
+                        </p>
+                        <p>}</p>
+                        <br>
+                        <p><span class="pink">.creative</span> {</p>
+                        <p class="indent">
+                            <span class="purple">design</span>:
+                            <span class="green">beautiful</span>;
+                        </p>
+                        <p class="indent">
+                            <span class="purple">style</span>:
+                            <span class="green">unique</span>;
+                        </p>
+                        <p>}</p>
+                    </div>
+
+                    <div class="code-footer">
+                        <span class="live-dot"></span>
+                        CSS is creativity
+                    </div>
+
+                </div>
+
+                <div class="floating-tag tag-one"># Styling</div>
+                <div class="floating-tag tag-two">Creative Design ✦</div>
+
+            </div>
+
+        </section>
+
+        <!-- About Section -->
+        <section class="section container" id="about">
+
+            <div class="section-heading">
+                <span class="section-label">01 — INTRODUCTION</span>
+                <h2>What is <span>CSS?</span></h2>
+                <p>Understanding the language behind beautiful websites.</p>
+            </div>
+
+            <div class="about-grid">
+
+                <div class="about-text glass-card">
+                    <h3>CSS stands for Cascading Style Sheets.</h3>
+
+                    <p>
+                        CSS is a stylesheet language used to describe
+                        how HTML elements should appear on a web page.
+                        It controls colors, fonts, spacing, layouts,
+                        backgrounds, and many other visual details.
+                    </p>
+
+                    <p>
+                        While HTML provides the structure and content
+                        of a website, CSS gives that content its visual
+                        identity and makes the design more attractive.
+                    </p>
+                </div>
+
+                <div class="about-highlight glass-card">
+                    <div class="highlight-icon">✦</div>
+                    <h3>HTML + CSS</h3>
+                    <p>
+                        HTML builds the structure.<br>
+                        CSS creates the style.
+                    </p>
+                    <div class="highlight-line"></div>
+                    <span>Two technologies, one beautiful experience.</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Importance Section -->
+        <section class="section container" id="importance">
+
+            <div class="section-heading">
+                <span class="section-label">02 — IMPORTANCE</span>
+                <h2>Why Do We Need <span>CSS?</span></h2>
+                <p>CSS makes websites more than just plain text.</p>
+            </div>
+
+            <div class="cards-grid">
+
+                <article class="feature-card glass-card">
+                    <div class="card-icon">🎨</div>
+                    <h3>Better Appearance</h3>
+                    <p>
+                        CSS adds colors, backgrounds, borders,
+                        and visual styles to websites.
+                    </p>
+                </article>
+
+                <article class="feature-card glass-card">
+                    <div class="card-icon">📱</div>
+                    <h3>Responsive Design</h3>
+                    <p>
+                        CSS helps websites adapt to different
+                        screen sizes and devices.
+                    </p>
+                </article>
+
+                <article class="feature-card glass-card">
+                    <div class="card-icon">⚡</div>
+                    <h3>Easy Maintenance</h3>
+                    <p>
+                        One stylesheet can control the design
+                        of multiple pages consistently.
+                    </p>
+                </article>
+
+                <article class="feature-card glass-card">
+                    <div class="card-icon">✨</div>
+                    <h3>Animations</h3>
+                    <p>
+                        CSS creates transitions, hover effects,
+                        and animations that improve interaction.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- Features Section -->
+        <section class="section container" id="features">
+
+            <div class="section-heading">
+                <span class="section-label">03 — MAIN FEATURES</span>
+                <h2>What Can CSS <span>Do?</span></h2>
+                <p>Explore the main styling possibilities.</p>
+            </div>
+
+            <div class="features-list">
+
+                <div class="feature-row glass-card">
+                    <span class="feature-number">01</span>
+                    <div>
+                        <h3>Colors and Backgrounds</h3>
+                        <p>
+                            CSS controls text colors, background colors,
+                            gradients, and background images.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="feature-row glass-card">
+                    <span class="feature-number">02</span>
+                    <div>
+                        <h3>Typography</h3>
+                        <p>
+                            It controls font families, sizes, weights,
+                            line spacing, and text alignment.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="feature-row glass-card">
+                    <span class="feature-number">03</span>
+                    <div>
+                        <h3>Layouts</h3>
+                        <p>
+                            CSS Flexbox and Grid help arrange elements
+                            into organized and flexible layouts.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="feature-row glass-card">
+                    <span class="feature-number">04</span>
+                    <div>
+                        <h3>Transitions and Animations</h3>
+                        <p>
+                            CSS makes elements move and change smoothly
+                            when users interact with them.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Selectors Section -->
+        <section class="section container" id="selectors">
+
+            <div class="section-heading">
+                <span class="section-label">04 — CSS BASICS</span>
+                <h2>Understanding <span>Selectors</span></h2>
+                <p>Selectors help us choose which HTML elements to style.</p>
+            </div>
+
+            <div class="table-wrapper glass-card">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Selector</th>
+                            <th>Example</th>
+                            <th>Purpose</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>Element</td>
+                            <td><code>p</code></td>
+                            <td>Selects all paragraph elements.</td>
+                        </tr>
+
+                        <tr>
+                            <td>Class</td>
+                            <td><code>.title</code></td>
+                            <td>Selects elements with a specific class.</td>
+                        </tr>
+
+                        <tr>
+                            <td>ID</td>
+                            <td><code>#header</code></td>
+                            <td>Selects an element with a specific ID.</td>
+                        </tr>
+
+                        <tr>
+                            <td>Universal</td>
+                            <td><code>*</code></td>
+                            <td>Selects all HTML elements.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </div>
+
+        </section>
+
+        <!-- Example Section -->
+        <section class="section container" id="example">
+
+            <div class="section-heading">
+                <span class="section-label">05 — PRACTICAL EXAMPLE</span>
+                <h2>See CSS in <span>Action</span></h2>
+                <p>A simple example of how CSS changes an HTML element.</p>
+            </div>
+
+            <div class="example-box glass-card">
+
+                <div class="example-code">
+                    <span class="code-title">HTML</span>
+                    <pre><code>&lt;h1 class="hello"&gt;
+  Hello World!
+&lt;/h1&gt;</code></pre>
+
+                    <span class="code-title">CSS</span>
+                    <pre><code>.hello {
+  color: purple;
+  text-align: center;
+  font-size: 35px;
+}</code></pre>
+                </div>
+
+                <div class="example-result">
+                    <span class="result-label">LIVE RESULT</span>
+                    <h2 class="demo-title">Hello World!</h2>
+                    <p>Simple code. Beautiful results.</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Conclusion -->
+        <section class="section container" id="conclusion">
+
+            <div class="conclusion-card">
+
+                <span class="section-label">06 — CONCLUSION</span>
+
+                <h2>CSS Turns Ideas Into <span>Visual Experiences.</span></h2>
+
+                <p>
+                    CSS is an essential part of modern web development.
+                    It improves the appearance, organization, and
+                    usability of websites. Learning CSS is an important
+                    step toward creating professional and responsive
+                    web pages.
+                </p>
+
+                <a href="#home" class="btn primary-btn">
+                    Back to Top ↑
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <a href="#home" class="logo">
+                <span class="logo-icon">C</span>
+                <span>CSS<span class="logo-dot">.</span></span>
+            </a>
+
+            <p>Designed with creativity & CSS.</p>
+
+            <span> <span id="year"></span> Noursein Mohammed Elzein</span>
+        </div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop"
+        aria-label="Back to top">↑</button>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
